@@ -1,0 +1,5 @@
+algos: [pso, rg_pso, ga, consensus, fj_consensus]
+scale: L
+seed_start: 100
+seed_end: 130
+out: results/L_30seeds

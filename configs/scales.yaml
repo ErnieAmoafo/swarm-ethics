@@ -1,0 +1,20 @@
+S:
+  countries: 2
+  universities_per_country: 2
+  departments_per_university: 4
+  iterations: 120
+M:
+  countries: 3
+  universities_per_country: 2
+  departments_per_university: 6
+  iterations: 150
+L:
+  countries: 4
+  universities_per_country: 3
+  departments_per_university: 6
+  iterations: 180
+XL:
+  countries: 5
+  universities_per_country: 5
+  departments_per_university: 10
+  iterations: 180

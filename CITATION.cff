@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite our paper."
+title: "A Fair-Baseline Protocol for Evaluating Multi-Agent Governance in Continuous AI Ethics Compliance"
+authors:
+  - family-names: Khurana
+    given-names: Sanchit
+    email: sanchit.khurana01@stud.uni-goettingen.de
+    affiliation: "University of Göttingen"
+  - family-names: Memarmoshrefi
+    given-names: Parisa
+    email: memarmoshrefi@informatik.uni-goettingen.de
+    affiliation: "University of Göttingen"
+version: 1.0.0
+date-released: 2025-11-13
+url: "https://github.com/GeniusLearner/swarm-ethics"
+license: MIT
+keywords:
+  - multi-agent systems
+  - particle swarm optimization
+  - AI ethics
+  - regulatory compliance
+  - governance

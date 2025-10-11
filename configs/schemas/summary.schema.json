@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://swarmethics.ai/schemas/summary.schema.json",
+  "title": "ExperimentSummary",
+  "description": "Schema for per-run summary rows exported by run_experiment.py",
+  "type": "object",
+  "properties": {
+    "algo": { "type": "string" },
+    "seed": { "type": "integer" },
+    "scale": { "type": "string" },
+    "mean_fitness": { "type": "number" },
+    "std_fitness": { "type": "number" },
+    "equity_variance": { "type": "number", "minimum": 0 },
+    "equity_theil": { "type": "number", "minimum": 0 },
+    "equity_gini": { "type": "number", "minimum": 0 },
+    "convergence_iters": { "type": ["integer", "null"], "minimum": 0 },
+    "recovery_iters": { "type": ["integer", "null"], "minimum": 0 }
+  },
+  "required": [
+    "algo",
+    "seed",
+    "scale",
+    "mean_fitness",
+    "std_fitness",
+    "equity_variance",
+    "equity_theil",
+    "equity_gini",
+    "convergence_iters",
+    "recovery_iters"
+  ],
+  "additionalProperties": false
+}

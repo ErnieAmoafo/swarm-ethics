@@ -1,0 +1,56 @@
+dims: 5
+dimension_names: [fairness, privacy, explainability, security, accountability]
+iterations: 150
+shock_at: 80
+shock_magnitude: 0.5
+shock_dim: 2
+rg_alpha: 0.35
+pso:
+  omega: 0.7
+  c1: 1.5
+  c2: 1.5
+  lr: 1.0
+  hetero: false
+  drift_rate: 0.0
+  hetero_beta:
+    alpha: 2.0
+    beta: 5.0
+hd_pso_overrides:
+  hetero: true
+  drift_rate: 0.01
+  omega_range: [0.4, 0.9]
+  c1_range: [0.8, 2.2]
+  c2_range: [0.8, 2.2]
+  lr_range:  [0.7, 1.4]
+rg_pso_overrides:
+  hetero: true
+  drift_rate: 0.01
+sa:
+  T0: 0.5
+  cooling: 0.98
+  step: 0.1
+ga:
+  cx_prob: 0.6
+  mut_prob: 0.3
+  mut_sigma: 0.08
+  tournament_k: 3
+nsga2:
+  cx_prob: 0.8
+  mut_prob: 0.2
+  mut_sigma: 0.08
+random_search:
+  proposal: gaussian
+  sigma: 0.2
+  accept_tie: false
+  restarts: 1
+consensus:
+  lambda_uni: 0.5
+  lambda_country: 0.2
+graph_density: 0.8
+graph_noise: 0.05
+ablations:
+  no_global_vector: false
+  no_country_weights: false
+  micro_only: false
+  meso_only: false
+  macro_only: false
