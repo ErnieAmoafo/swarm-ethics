@@ -1,0 +1,5 @@
+Scale,Agents,Sec_Per_Iter
+Base Scale,72,0.0009
+Institutional Scale,1000,0.0079
+City Scale,5000,0.0321
+National Scale,125000,0.6503

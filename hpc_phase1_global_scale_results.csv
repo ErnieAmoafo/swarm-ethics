@@ -1,0 +1,5 @@
+Scale,Agents,Cores,Memory_MB,Sec_Per_Iter,Convergence_Iter
+Ultra-Scale (Baseline),10000,4,1.41,0.0084,3
+National Scale,125000,4,15.34,0.1025,3
+Continental Scale,1000000,4,122.36,0.7086,2
+Global Scale,5000000,4,611.35,3.9093,2
